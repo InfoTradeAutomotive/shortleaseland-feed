@@ -20,7 +20,7 @@ from xml.sax.saxutils import escape
 
 SITE = "https://www.shortleaseland.nl"
 SITEMAP = f"{SITE}/dl_supply-sitemap.xml"
-STORE_CODE = "5347"  # Havenstraat 28, 5347 KK Oss
+STORE_CODE = "5801"  # winkelcode Bedrijfsprofiel Shortleaseland (Johanna, Basecamp 1-12-2026)
 COLOR_FALLBACK = "Divers"
 UA = "Mozilla/5.0 (InfoTrade feed)"
 PAUSE = 0.3  # niet parallel, de site rustig laten
