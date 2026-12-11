@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "gevonden": 437,
+  "in_feed": 436,
+  "per_soort": {
+    "personenauto": 282,
+    "bedrijfswagen": 154
+  },
+  "niet_in_feed": {
+    "https://www.shortleaseland.nl/aanbod/cupra-terramar-53945615/": [
+      "prijs"
+    ]
+  },
+  "mislukt": {},
+  "started_at": "2026-12-11T20:09:20.028710+00:00",
+  "finished_at": "2026-12-11T20:28:07.077852+00:00"
+}
