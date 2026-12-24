@@ -23,6 +23,7 @@ SITEMAP = f"{SITE}/dl_supply-sitemap.xml"
 STORE_CODE = "5801"  # winkelcode Bedrijfsprofiel Shortleaseland (Johanna, Basecamp 1-12-2026)
 COLOR_FALLBACK = "Divers"
 UA = "Mozilla/5.0 (InfoTrade feed)"
+LINK_PARAMS = "?price_type=operational_lease&audience=b2b"  # zonder price_type stuurt de site door en valt de gclid weg
 PAUSE = 0.3  # niet parallel, de site rustig laten
 
 ENGINE = [("plug-in", "plug_in_hybrid"), ("hybride", "hybrid"), ("elektr", "electric"),
@@ -95,8 +96,8 @@ def item(v: dict, year: int) -> str:
         g("google_product_category", 916),
         g("id", v["id"]),
         g("title", title),
-        g("link", v["url"]),
-        g("link_template", v["url"] + "?store={store_code}"),
+        g("link", v["url"] + LINK_PARAMS),
+        g("link_template", v["url"] + LINK_PARAMS + "&store={store_code}"),
         g("image_link", v["image"]),
         g("price", f'{v["price"]} EUR'),
         g("condition", "New"),

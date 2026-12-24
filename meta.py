@@ -190,7 +190,7 @@ def main() -> int:
             "description": f"Shortlease {model} vanaf € {prijs} per maand excl. btw. Flexibel vanaf 1 maand, "
                            "inclusief verzekering, onderhoud en wegenbelasting.",
             "availability": "in stock", "condition": "used", "price": f"{prijs}.00 EUR",
-            "link": f"{v['link']}?price_type=operational_lease&audience=b2b",
+            "link": f"{v['link'].split('?')[0]}?price_type=operational_lease&audience=b2b",
             "image_link": f"{BASIS_URL}/beeld/{bestand}", "brand": ontsnapt(v["brand"]),
             "google_product_category": "916", "product_type": "Shortlease > Personenauto",
             "custom_label_0": v["custom_label_1"], "custom_label_1": BRANDSTOF.get(v["engine"], v["engine"] or ""),
